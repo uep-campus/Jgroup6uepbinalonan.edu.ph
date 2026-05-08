@@ -1,0 +1,269 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background: whitesmoke;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo h2 {
+    color: maroon;
+    font-size: 40px;
+}
+
+.logo span {
+    font-size: 14px;
+    color: #333;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: maroon;
+    font-weight: bold;
+}
+
+.apply-btn {
+    background-color: maroon;
+    color: white !important;
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+h1 {
+    text-align: center;
+    margin: 40px 0 10px;
+}
+
+p {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.uab-footer {
+    background-color: maroon;
+    color: white;
+    padding: 60px 40px 20px;
+}
+
+.footer-main {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+
+.school-name {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+address {
+    font-style: normal;
+    opacity: 0.9;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+
+.social-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.social-icons a {
+    color: white;
+    text-decoration: none;
+    margin-right: 10px;
+    opacity: 0.8;
+}
+
+.social-icons a:hover {
+    opacity: 1;
+}
+
+
+.footer-links-grid {
+    display: grid;
+    grid-template-columns: 200px;
+    gap: 20px;
+}
+
+.link-column h3 {
+    margin-bottom: 10px;
+}
+
+.link-column ul {
+    list-style: none;
+}
+
+.link-column li {
+    padding: 8px 0;
+    border-top: 1px solid #ffffff22;
+}
+
+.link-column a {
+    color: white;
+    text-decoration: none;
+}
+
+.link-column a:hover {
+    text-decoration: underline;
+}
+
+
+.footer-divider {
+    margin: 40px 0 20px;
+    border: 1px solid #ffffff22;
+}
+
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.uab-logo-text {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.nondiscrimination {
+    background: maroon;
+    padding: 5px 12px;
+    border-radius: 4px;
+    display: inline-block;
+    margin-bottom: 10px;
+    color: white;
+    text-decoration: none;
+}
+
+.sub-legal {
+    font-size: 12px;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f8f8;
+}
+
+.header, .footer {
+    background-color: #800000; 
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+.header h1 { margin: 0; font-size: 24px; }
+.header h3 { margin: 5px 0 0; font-weight: normal; opacity: 0.9; }
+
+.main-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.grid-title {
+    color: white;
+    background: #bbb; 
+    display: inline-block;
+    padding: 5px 30px;
+    border-radius: 20px;
+    margin-bottom: 30px;
+    font-size: 18px;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.2);
+}
+
+.card-image-container {
+    position: relative;
+    height: 180px;
+    overflow: hidden;
+}
+
+.card-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.card:hover .card-image {
+    transform: scale(1.1);
+}
+
+.card-text {
+    padding: 15px;
+    border-top: 1px solid #eee;
+}
+
+.card-title {
+    margin: 0;
+    font-weight: bold;
+    color: #333;
+    font-size: 14px;
+}
+
+@media (max-width: 992px) { .card-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .card-grid { grid-template-columns: 1fr; } }
+
+.card-description {
+    display: block;
+    margin-top: 8px;
+    font-size: 13px;
+    color: #666;
+}

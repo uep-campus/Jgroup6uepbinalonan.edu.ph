@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UEP | Enrollment Form</title>
+    <link rel="stylesheet" href="enrollstyle.css">
+</head>
+<body>
+
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">UEP <span> University of Eastern Pangasinan Enrollment</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#">Portal Login</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="enrollment-wrapper">
+        <div class="form-header">
+            <h1>Student Enrollment Form</h1>
+            <p>Please fill out the information below accurately to start your journey with UEP.</p>
+        </div>
+
+        <form class="enrollment-form">
+
+            <div class="progress-container">
+                <div class="step active">1. Personal Info</div>
+            </div>
+
+
+            <div class="form-section">
+                <h3>Personal Information</h3>
+                <div class="input-grid">
+                    <div class="input-group">
+                        <label>First Name</label>
+                        <input type="text" placeholder="e.g. Juan" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Last Name</label>
+                        <input type="text" placeholder="e.g. Dela Cruz" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Date of Birth</label>
+                        <input type="date" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Gender</label>
+                        <select>
+                            <option>Male</option>
+                            <option>Female</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h3>Academic Program Selection</h3>
+                <div class="input-grid">
+                    <div class="input-group full-width">
+                        <label>Preferred Course</label>
+                        <select required>
+                            <option value="" disabled selected>Select a Program</option>
+                            <option>BS Information Technology</option>
+                            <option>BS Criminology</option>
+                            <option>BS Hospitality Management</option>
+                            <option>BS Business Administration</option>
+                            <option>BS Civil Engineering</option>
+                            <option>BS Accountancy</option>
+                             <option>BS Education</option>
+                              <option>BS Midwifery</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label>Student Type</label>
+                        <select>
+                            <option>New Student (Freshman)</option>
+                            <option>Transferee</option>
+                            <option>Returnee</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="submit-btn">Submit Enrollment Application</button>
+            </div>
+        </form>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>University of Eastern Pangasinan</h4>
+                <p>Binalonan, Pangasinan</p>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p>Email: enroll@uep.edu.ph</p>
+                <p>Phone: (075) 123-4567</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 University of Eastern Pangasinan. All Rights Reserved.
+        </div>
+    </footer>
+
+<div id="popup-overlay" class="overlay">
+
+    <div class="popup-box">
+        <div class="popup-icon">✔</div>
+        <h2>Application Sent!</h2>
+        <p>Thank you for choosing UEP. Our admissions team will review your data and contact you soon via email.</p>
+        <button onclick="closePopup()" class="close-btn">Great!</button>
+    </div>
+</div>
+<script>
+
+function showPopup() {
+    document.getElementById('popup-overlay').style.display = 'flex';
+}
+
+
+function closePopup() {
+    document.getElementById('popup-overlay').style.display = 'none';
+}
+
+
+const enrollmentForm = document.querySelector('.enrollment-form');
+
+enrollmentForm.addEventListener('submit', function(e) {
+    e.preventDefault();
+    showPopup();
+});
+</script>
+</body>
+</html>

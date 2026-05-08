@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UEP | Student Portal</title>
+    <link rel="stylesheet" href="portalsytle.css">
+</head>
+<body>
+
+
+<aside class="portal-sidebar">
+    <div class="sidebar-header">
+        <div class="portal-logo">UEP</div>
+        <span>Student Portal</span>
+    </div>
+    
+    <nav class="sidebar-nav">
+        <a href="#" class="active" onclick="showView('dashboard-view', event)">📊 Dashboard</a>
+        <a href="#" onclick="showView('schedule-view', event)">📅 Class Schedule</a>
+        <a href="#" onclick="showView('settings-view', event)">⚙️ Settings</a>
+    </nav>
+
+    <div class="sidebar-footer">
+        <a href="index.html" class="logout-btn">🚪 Logout</a>
+    </div>
+</aside>
+
+<main class="portal-main">
+    <header class="portal-topbar">
+        <div class="welcome-msg">
+            <h2>Welcome back, <strong>crystal balagbag</strong></h2>
+            <p>2024-00123 • BS Information Technology</p>
+        </div>
+        <div class="user-profile">
+            <img src="images/avatar.png" alt="Profile" class="avatar">
+        </div>
+    </header>
+
+    <section id="dashboard-view" class="portal-view">
+        <section class="portal-grid">
+            <div class="portal-card info">
+                <h3>GWA (Previous Sem)</h3>
+                <span class="highlight-text">0.00</span>
+            </div>
+
+            <div class="portal-card info">
+
+                <h3>Current Units</h3>
+
+                <span class="highlight-text">0</span>
+
+            </div>
+
+            <div class="portal-card info">
+
+                <h3>Account Status</h3>
+
+                <span class="highlight-text status-paid">n\a</span>
+
+            </div>
+        </section>
+    </section>
+
+   <section id="schedule-view" class="portal-view" style="display:none;">
+    <h2>📅 First Semester Schedule</h2>
+    <div class="portal-card full-width">
+        <table class="schedule-table">
+            <thead>
+                <tr>
+                    <th>Subject</th>
+                    <th>Day</th>
+                    <th>Time</th>
+                    <th>Room</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Web Development 1</td>
+                    <td>Mon/Wed</td>
+                    <td>8:00 AM - 10:00 AM</td>
+                    <td>Comp Lab 1</td>
+                </tr>
+                <tr>
+                    <td>Database Systems</td>
+                    <td>Tue/Thu</td>
+                    <td>1:00 PM - 2:30 PM</td>
+                    <td>Room 302</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<section id="settings-view" class="portal-view" style="display:none;">
+    <h2>⚙️ Account Settings</h2>
+    <div class="portal-card info">
+        <label>Change Password</label>
+        <!-- Added an ID to the input so we can clear it later -->
+        <input type="password" id="new-password-input" placeholder="New Password">
+        
+        <!-- Trigger the popup on click -->
+        <button class="action-item" onclick="handlePasswordUpdate()">Update</button>
+    </div>
+</section>
+</main>
+
+<script>
+
+function showView(viewId, e) {
+
+    const views = document.querySelectorAll('.portal-view');
+    views.forEach(view => view.style.display = 'none');
+
+    document.getElementById(viewId).style.display = 'block';
+
+    const links = document.querySelectorAll('.sidebar-nav a');
+    links.forEach(link => link.classList.remove('active'));
+    
+    e.currentTarget.classList.add('active');
+}
+function handlePasswordUpdate() {
+    const passwordInput = document.getElementById('new-password-input');
+    
+    // Check if the input is empty
+    if (passwordInput.value.trim() === "") {
+        alert("Please enter a new password first!");
+        return;
+    }
+
+    // 1. Change the text of your existing popup dynamically
+    const popupTitle = document.querySelector('.popup-box h2');
+    const popupText = document.querySelector('.popup-box p');
+    
+    popupTitle.innerText = "Password Updated!";
+    popupText.innerText = "Your account security has been updated successfully. Use your new password for your next login.";
+
+    // 2. Show the popup (using the function we made before)
+    showPopup();
+
+    // 3. Clear the input field
+    passwordInput.value = "";
+}
+
+// Reuse your existing show/hide functions
+function showPopup() {
+    document.getElementById('popup-overlay').style.display = 'flex';
+}
+
+function closePopup() {
+    document.getElementById('popup-overlay').style.display = 'none';
+}
+</script>
+<!-- THE OVERLAY (Dark Background) -->
+<div id="popup-overlay" class="overlay">
+    <!-- THE POPUP BOX -->
+    <div class="popup-box">
+        <div class="popup-icon">✔</div>
+        <h2>Application Sent!</h2>
+        <p>Thank you for choosing UEP. Our admissions team will review your data and contact you soon via email.</p>
+        <button onclick="closePopup()" class="close-btn">Great!</button>
+    </div>
+</div>
+</body>
+</html>

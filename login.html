@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UEP Undergraduate Admissions</title>
+    <link rel="stylesheet" href="loginstyle.css">
+</head>
+<body>
+
+    <header class="uep-header">
+        <div class="top-bar">
+            <div class="logo-area">
+                <span class="uep-logo">UEP</span>
+                <span class="school-name">University of Eastern Pangasinan</span>
+            </div>
+            <div class="top-nav">
+                <a href="apply.html">Apply Now</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+        </div>
+        <nav class="main-nav">
+            <a href="index.html">Home</a>
+        </nav>
+    </header>
+
+    <main class="content-container">
+        <aside class="sidebar">
+            <h3 class="active">Apply</h3>
+            <ul>
+                <li id="tab-freshman" class="selected" onclick="switchTab('freshman')">Freshman</li>
+                <li id="tab-transfer" onclick="switchTab('transfer')">Transfer</li>
+            </ul>
+            <button class="status-btn">Check Application Status</button>
+        </aside>
+
+        <section class="main-content">
+<div id="content-freshman" class="tab-content">
+    <nav class="breadcrumb">Apply > Freshman</nav>
+    <h1 class="page-title">FRESHMAN APPLICANTS</h1>
+    <div class="title-line"></div>
+    
+    <div class="info-links">
+        <div class="accordion-item">
+            <div class="link-item" onclick="toggleAccordion('freshman-how')">
+                How to Apply <span class="chevron">›</span>
+            </div>
+            
+            <div id="freshman-how" class="dropdown-content">
+                <div class="apply-step">
+                    <h3>1. Register Online</h3>
+                    <p>Complete the form: <a href="enroll.html" target="_blank">Online Admission Portal</a></p>
+                </div>
+
+                <div class="apply-step">
+                    <h3>2. Visit the Guidance Office</h3>
+                    <ul class="requirements-list">
+                        <li>Photocopy of Certificate of Grade 12 Enrollment or Grades</li>
+                        <li>Photocopy PSA/NSO Birth Certificate</li>
+                        <li>2 pcs Long Folder & Long Brown Envelope</li>
+                        <li>2pcs 2x2 ID picture with name tag</li>
+                    </ul>
+                </div>
+
+                <div class="apply-step">
+                    <h3>3. Receive Your Test Schedule</h3>
+                    <p>Once your requirements are submitted, you will be given your admission test schedule and permit.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <div class="link-item" onclick="toggleAccordion('freshman-status')">
+                Check Application Status <span class="chevron">›</span>
+            </div>
+            <div id="freshman-status" class="dropdown-content">
+                <p>Results are typically released 2 weeks after the examination date.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="content-transfer" class="tab-content" style="display: none;">
+    <nav class="breadcrumb">Apply > Transfer</nav>
+    <h1 class="page-title">TRANSFER APPLICANTS</h1>
+    <div class="title-line"></div>
+    
+    <div class="info-links">
+        <div class="accordion-item">
+            <div class="link-item" onclick="toggleAccordion('transfer-how')">
+                How to Transfer to UEP <span class="chevron">›</span>
+            </div>
+            
+            <div id="transfer-how" class="dropdown-content">
+                <div class="apply-step">
+                    <h3>1. Register Online</h3>
+                    <p>Register via the <a href="enroll.html" target="_blank">Online Admission Portal</a>.</p>
+                </div>
+
+                <div class="apply-step">
+                    <h3>2. Visit the Guidance Office</h3>
+                    <ul class="requirements-list">
+                        <li>Photocopy of Official Transfer of Records (OTR)</li>
+                        <li>Photocopy of Honorable Dismissal / Good Moral</li>
+                        <li>Photocopy of PSA/NSO Birth Certificate</li>
+                        <li>2 pcs Long Folder & Brown Envelope</li>
+                        <li>2pcs 2x2 ID picture with name tag</li>
+                    </ul>
+                </div>
+
+                <div class="apply-step">
+                    <h3>3. Receive Your Test Schedule</h3>
+                    <p>Once your requirements are submitted, you will be given your admission test schedule and permit.</p>
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item">
+            <div class="link-item" onclick="toggleAccordion('transfer-faq')">
+                Transfer FAQs <span class="chevron">›</span>
+            </div>
+            <div id="transfer-faq" class="dropdown-content">
+                <p>Transfer applications are typically processed within 5-7 working days after complete submission of documents.</p>
+            </div>
+        </div>
+    </div>
+</div>
+        </section>
+    </main>
+
+<footer class="uab-footer">
+
+    <div class="footer-main">
+
+        <div class="footer-brand">
+            <h2 class="school-name">University of Eastern Pangasinan</h2>
+            <address>
+                Canarvacanan 2436 Binalonan<br>
+                Philippines
+            </address>
+
+            <div class="social-container">
+                <a href="contact.html" class="btn-contact">Contact Us</a>
+
+                <div class="social-icons">
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">YouTube</a>
+                    <a href="#">X</a>
+                    <a href="#">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+
+        <nav class="footer-links-grid">
+
+            <div class="link-column">
+                <h3>ABOUT UEP</h3>
+                <ul>
+                    <li><a href="Apply.html">Apply</a></li>
+                    <li><a href="Courses.html">Courses</a></li>
+                    <li><a href="News.html">News</a></li>
+                    <li><a href="index.html">Home</a></li>
+                </ul>
+            </div>
+
+        </nav>
+
+    </div>
+
+    <hr class="footer-divider">
+
+    <div class="footer-bottom">
+
+        <div class="uab-logo-section">
+            <span class="uab-logo-text">UEP</span>
+            <span class="uab-full-name">University of Eastern Pangasinan</span>
+        </div>
+
+        <div class="legal-links">
+            <a href="#" class="nondiscrimination">Privacy Notice</a>
+
+            <div class="sub-legal">
+                <span>Crafted with ♡ by Group 6.</span>
+                <span>© 2026 University of Eastern Pangasinan. All rights reserved.</span>
+            </div>
+        </div>
+
+    </div>
+
+</footer>
+
+    <script>
+        function toggleAccordion(id) {
+            const content = document.getElementById(id);
+            const parent = content.parentElement.querySelector('.link-item');
+            content.classList.toggle('open');
+            parent.classList.toggle('active');
+        }
+        function switchTab(type) {
+            document.getElementById('tab-freshman').classList.remove('selected');
+            document.getElementById('tab-transfer').classList.remove('selected');
+            document.getElementById('content-freshman').style.display = 'none';
+            document.getElementById('content-transfer').style.display = 'none';
+            document.getElementById('tab-' + type).classList.add('selected');
+            document.getElementById('content-' + type).style.display = 'block';
+        }
+        function toggleAccordion(id) {
+    const content = document.getElementById(id);
+    const parentItem = content.parentElement.querySelector('.link-item');
+    const allContent = document.querySelectorAll('.dropdown-content');
+    const allLinks = document.querySelectorAll('.link-item');
+    allContent.forEach((item) => {
+        if (item.id !== id && item.classList.contains('open')) {
+            item.classList.remove('open');
+            item.style.maxHeight = null;
+        }
+    });
+    allLinks.forEach((link) => {
+        if (link !== parentItem) {
+            link.classList.remove('active');
+        }
+    });
+    if (content.classList.contains('open')) {
+        content.classList.remove('open');
+        content.style.maxHeight = null;
+        parentItem.classList.remove('active');
+    } else {
+        content.classList.add('open');
+        content.style.maxHeight = content.scrollHeight + "px"; 
+        parentItem.classList.add('active');
+    }
+}
+    </script>
+</body>
+</html>

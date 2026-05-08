@@ -1,0 +1,230 @@
+:root {
+    --uep-maroon: #800000;
+    --uep-dark: #600000;
+    --sidebar-bg: #1a1a1a;
+    --main-bg: #f4f7f6;
+    --card-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+body {
+    display: flex;
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: var(--main-bg);
+}
+
+.portal-sidebar {
+    width: 260px;
+    height: 100vh;
+    background-color: var(--sidebar-bg);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+}
+
+.sidebar-header {
+    padding: 30px;
+    text-align: center;
+    border-bottom: 1px solid #333;
+}
+
+.portal-logo {
+    font-size: 2rem;
+    font-weight: bold;
+    color: white;
+}
+
+.sidebar-nav {
+    flex-grow: 1;
+    padding-top: 20px;
+}
+
+.sidebar-nav a {
+    display: block;
+    padding: 15px 30px;
+    color: #bbb;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.sidebar-nav a:hover, .sidebar-nav a.active {
+    background-color: var(--uep-maroon);
+    color: white;
+}
+
+.sidebar-footer {
+    padding: 20px;
+    border-top: 1px solid #333;
+}
+
+.logout-btn {
+    color: #ff4d4d;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.portal-main {
+    margin-left: 260px;
+    width: calc(100% - 260px);
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+.portal-topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.welcome-msg h2 { margin: 0; font-size: 1.8rem; color: #333; }
+.welcome-msg p { margin: 5px 0 0; color: #777; }
+
+.avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 2px solid var(--uep-maroon);
+}
+
+.portal-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.portal-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: var(--card-shadow);
+}
+
+.portal-card h3 {
+    margin-top: 0;
+    font-size: 1rem;
+    color: #666;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.highlight-text {
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--uep-maroon);
+}
+
+.status-paid { color: #27ae60; }
+
+.full-width { grid-column: span 3; }
+
+.action-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.action-item {
+    background: #fdfdfd;
+    border: 1px solid #ddd;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    color: var(--uep-maroon);
+    transition: 0.3s;
+}
+
+.action-item:hover {
+    background: var(--uep-maroon);
+    color: white;
+}
+
+.announce-box { grid-column: span 2; }
+
+.announcement-item {
+    border-left: 4px solid var(--uep-maroon);
+    padding: 10px 20px;
+    background: #f9f9f9;
+    margin-top: 15px;
+}
+
+
+.schedule-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.schedule-table th, .schedule-table td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+.schedule-table th {
+    background-color: #f9f9f9;
+    color: var(--uep-maroon);
+}
+
+
+input[type="password"] {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0 20px 0;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.overlay {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    z-index: 2000;
+    justify-content: center;
+    align-items: center;
+}
+
+.popup-box {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    max-width: 400px;
+    width: 90%;
+    animation: slideUp 0.4s ease-out;
+}
+
+.popup-icon {
+    font-size: 50px;
+    color: white;
+    background: #27ae60; 
+    width: 80px; height: 80px;
+    line-height: 80px;
+    border-radius: 50%;
+    margin: 0 auto 20px;
+}
+
+.popup-box h2 { color: #800000; margin-bottom: 10px; }
+.popup-box p { color: #666; margin-bottom: 25px; }
+
+/* The button inside the popup */
+.close-btn {
+    background: #800000;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Simple entry animation */
+@keyframes slideUp {
+    from { transform: translateY(50px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
